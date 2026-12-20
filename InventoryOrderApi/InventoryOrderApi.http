@@ -1,0 +1,6 @@
+@InventoryOrderApi_HostAddress = http://localhost:5067
+
+GET {{InventoryOrderApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
